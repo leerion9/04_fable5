@@ -1,0 +1,128 @@
+{
+  "params": {
+    "strategy": "la_mom",
+    "start": "2020-01-01",
+    "end": "2026-05-31",
+    "archive_base": "c:\\cursor\\00_archive\\data\\naver_daily_archive",
+    "symbol_master": "c:\\cursor\\00_archive\\data\\kr_symbol_master.json",
+    "initial_bankroll": 100000000.0,
+    "max_positions": 10,
+    "cost_total": 0.002,
+    "budget_fixed": 10000000.0,
+    "exclude_etf": true,
+    "exclude_preferred": true,
+    "min_listing_days": 60,
+    "min_mcap": 100000000000.0,
+    "min_trading_value": 5000000000.0,
+    "min_price": 1000.0,
+    "rv_min": 2.0,
+    "tvr_min": 0.7,
+    "r1_max": 0.15,
+    "r1_min": 0.0,
+    "vol_ma_window": 20,
+    "w_r1": 0.45,
+    "w_r5": 0.25,
+    "w_rv": 0.2,
+    "w_tvr": 0.1,
+    "rev_r1_min": -0.12,
+    "rev_r1_floor": -0.25,
+    "rev_rv_min": 2.0,
+    "rev_tvr_min": 0.6,
+    "rev_w_r1": 0.4,
+    "rev_w_rv": 0.3,
+    "rev_w_tvr": 0.2,
+    "rev_w_r5": 0.1,
+    "trade_mode": "t1o_t1c",
+    "seed": 42,
+    "verbose": true,
+    "buy_cost": 0.001,
+    "sell_cost": 0.001,
+    "cost_mult_legacy": 0.998,
+    "effective_end": "2026-05-29",
+    "cost_mult": 0.998,
+    "sell_mode": "t1o_t1c",
+    "trade_mode_label": "T+1시가→T+1종가",
+    "K": null,
+    "vol_spike_mult": 2.0,
+    "mcap_top_ratio": null
+  },
+  "fixed": {
+    "trades": 14859,
+    "trade_days": 1492,
+    "net_pnl": -1022168355.0,
+    "profit": 2521320740.0,
+    "profit_cnt": 5988,
+    "loss": -3543489095.0,
+    "loss_cnt": 8871,
+    "win_rate": 40.29880880274581,
+    "avg_ret": -0.6886555505726555,
+    "avg_daily": 9.95911528150134
+  },
+  "bankroll": {
+    "trades": 10904,
+    "trade_days": 1457,
+    "win_rate": 40.07703595011005,
+    "final_bankroll": 38917.897000955134,
+    "cum_ret": -99.96108210299904,
+    "cagr": -70.63991634974359,
+    "mdd": 99.96258275049992
+  },
+  "yearly": [
+    {
+      "year": 2020,
+      "trades": 1880,
+      "win_rate": 41.27659574468085,
+      "return_pct": -67.70264999999999,
+      "start_bankroll": 100000000.0,
+      "end_bankroll": 32297350.0
+    },
+    {
+      "year": 2021,
+      "trades": 2405,
+      "win_rate": 43.07692307692308,
+      "return_pct": -77.705387593719,
+      "start_bankroll": 32297350.0,
+      "end_bankroll": 7200569.0
+    },
+    {
+      "year": 2022,
+      "trades": 2382,
+      "win_rate": 39.58858102434928,
+      "return_pct": -85.79269221640679,
+      "start_bankroll": 7200569.0,
+      "end_bankroll": 1023007.0
+    },
+    {
+      "year": 2023,
+      "trades": 2150,
+      "win_rate": 38.18604651162791,
+      "return_pct": -80.7180205023035,
+      "start_bankroll": 1023007.0,
+      "end_bankroll": 197256.0
+    },
+    {
+      "year": 2024,
+      "trades": 1284,
+      "win_rate": 38.70716510903427,
+      "return_pct": -55.862432574928015,
+      "start_bankroll": 197256.0,
+      "end_bankroll": 87064.0
+    },
+    {
+      "year": 2025,
+      "trades": 639,
+      "win_rate": 37.558685446009385,
+      "return_pct": -37.75843057980336,
+      "start_bankroll": 87064.0,
+      "end_bankroll": 54190.0
+    },
+    {
+      "year": 2026,
+      "trades": 164,
+      "win_rate": 34.756097560975604,
+      "return_pct": -28.182511531730704,
+      "start_bankroll": 54190.0,
+      "end_bankroll": 38918.0
+    }
+  ]
+}

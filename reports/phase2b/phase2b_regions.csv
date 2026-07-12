@@ -1,0 +1,3 @@
+description,axis,bins,passed,n_events,n_days,gross_mean_bp,net_mean_bp,t_stat,year_sign_match,y2020_contrib_pct,tail_bottom1pct_mean_bp,failures
+signal_return[20%+],signal_return,20%+,False,936,510,150.9280242424646,125.9280242424646,7.462611251067587,4,37.70948862819931,-1673.524969861319,하위 1% 평균 -16.74% < -10%
+signal_returnxkospi_regime[20%+×below_ma20+20%+×above_ma20],signal_returnxkospi_regime,20%+×below_ma20|20%+×above_ma20,False,936,510,150.9280242424646,125.9280242424646,7.462611251067587,4,37.70948862819931,-1673.524969861319,하위 1% 평균 -16.74% < -10%

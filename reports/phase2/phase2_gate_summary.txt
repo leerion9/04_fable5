@@ -1,0 +1,4 @@
+H1_pass=False
+H3_pass=False
+H1_effect_bp=-7.49
+H3_effect_bp=-5.25

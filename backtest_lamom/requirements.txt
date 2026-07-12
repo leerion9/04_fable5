@@ -1,0 +1,8 @@
+# LA-MOM / OR-REV 백테스트 + PPT
+pandas>=2.0
+pyarrow>=14
+numpy>=1.24
+tqdm>=4.66
+matplotlib>=3.7
+python-pptx>=0.6.21
+Pillow>=10.0

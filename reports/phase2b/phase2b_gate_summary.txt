@@ -1,0 +1,5 @@
+verdict=FAIL
+proceed_phase3=False
+n_passed_regions=0
+h1_overnight_gate=False
+h3_overnight_gate=False
